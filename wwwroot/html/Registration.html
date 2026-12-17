@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>SignUp</title>
+    <script src="../js/validation.js"></script>
+</head>
+<body>
+    <table border="1" style="width:80%" cellpadding="15" align="center">s
+        <tr>
+            <td colspan="7"></td>
+        </tr>
+        <tr>
+            <td style="width:25%"></td>
+            <td><a href="https://www.youtube.com/channel/UCQHX6ViZmPsWiYSFAyS0a3Q"><b> <img src="../images/image5.jpg" alt="LOGO" width="70" height="70"/></b></a>
+            </td>
+            <th>צור קשר</th>
+            <th>תקנון</th>
+            <th>אודות</th>
+            <th>על הפרויקט</th>
+            <td style="width:25%"></td>
+        </tr>
+        <tr>
+            <th colspan="7" style="height:50px; color:#5CAF49">דף הרשמה</th>
+        </tr>
+    </table>
+    <br />
+
+    <form id="form1" action="homepage.html" onsubmit="return validate()">
+        <table border="1" style="width:80%" cellpadding="15" align="center">
+            <tr>
+                <td style="width:50%; vertical-align:top">
+                    <table border="1" cellpadding="10" align="center" dir="rtl" style="width:100%">
+                        <tr>
+                            <td align="right"><h3>טלפון:</h3></td>
+                            <td>
+                                <input type="number" name="uMobile" id="uMobile" placeholder="טלפון נייד" />
+                                <select id="mPhonePref" name="mPhonePref" style="padding:3px"></select>
+                            </td>
+                            <td><div id="uMobile_error" style="color:red"></div></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><h3>תאריך לידה:</h3></td>
+                            <td>
+                                <select id="day" name="day"></select>
+                                <select id="month" name="month" onchange="dayInitilize()"></select>
+                                <select id="year" name="year" onchange="dayInitilize()"></select>
+                            </td>
+                            <td><div id="day_error" style="color:red"></div></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><h3>מגדר:</h3></td>
+                            <td>
+                                <input type="radio" id="male" name="gender" value="male" /> זכר
+                                <input type="radio" id="female" name="gender" value="female" /> נקבה
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                <input type="checkbox" id="termsID" name="terms" />
+                                נא לעיין בתקנון ולאשר את <u style="color:blue">תנאי השימוש</u> באתר
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                <input type="submit" id="submit" value="סיים הרשמה" style="width:100%; height:40px; background-color:#5CAF49; color:white" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td style="width:50%; vertical-align:top">
+                    <table border="1" cellpadding="10" align="center" dir="rtl" style="width:100%">
+                        <tr>
+                            <td align="right"><h3>שם פרטי:</h3></td>
+                            <td><input type="text" name="fName" id="fName" placeholder="שם פרטי" /></td>
+                            <td><div id="fName_error" style="color:red"></div></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><h3>שם משפחה:</h3></td>
+                            <td><input type="text" name="lName" id="lName" placeholder="שם משפחה" /></td>
+                            <td><div id="lName_error" style="color:red"></div></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><h3>Email:</h3></td>
+                            <td><input type="text" name="uEmail" id="uEmail" placeholder="Email" /></td>
+                            <td><div id="uEmail_error" style="color:red"></div></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><h3>סיסמא:</h3></td>
+                            <td>
+                                <input type="password" name="uPass" id="uPass" placeholder="סיסמא" />
+                                <br />
+                                <input type="checkbox" id="checkboxID" onclick="showPassword()" /> show password
+                            </td>
+                            <td><div id="uPass_error" style="color:red"></div></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><h3>אימות סיסמא:</h3></td>
+                            <td><input type="password" name="confirmPassword" id="confirmPassword" placeholder="אימות סיסמא" /></td>
+                            <td><div id="confirmPassword_error" style="color:red"></div></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
